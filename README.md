@@ -77,7 +77,7 @@ plt.show()
 
 ```py
 # Load the image
-image = cv2.imread('Tamizh.jpeg') 
+image = cv2.imread('Luffy.jpg') 
 
 # Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
@@ -94,7 +94,7 @@ plt.show()
 4. Draw a rectangle around  the whole image.
 ```py
 # Load the image
-image = cv2.imread('Luffy.jpeg') 
+image = cv2.imread('Luffy.jpg') 
 
 # Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
@@ -114,7 +114,7 @@ plt.show()
 5. Add the text "OpenCV Drawing" at the top-left corner of the image.
 ```py
 # Load the image
-image = cv2.imread('Luffy.jpeg') 
+image = cv2.imread('Luffy.jpg') 
 
 # Convert BGR (OpenCV's default) to RGB (Matplotlib's expected color order)
 img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
@@ -130,7 +130,7 @@ plt.show()
 6. Original RGB image and display it.
 ```py
 # Load the image
-image = cv2.imread('Luffy.jpeg') 
+image = cv2.imread('Luffy.jpg') 
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 
 # Original RGB Image
@@ -197,7 +197,7 @@ plt.show()
 12. Resize the original image to half its size and display it.
 ```py
 # Load the image
-image = cv2.imread('Luffy.jpeg') 
+image = cv2.imread('Luffy.jpg') 
 image.shape
 
 # Resize the image to half its size
@@ -217,7 +217,7 @@ plt.show()
 
 ```py
 # Load the image
-image = cv2.imread('Luffy.jpeg') 
+image = cv2.imread('Luffy.jpg') 
 image.shape
 
 # Crop a 300x300 region starting from (50, 50)
@@ -266,62 +266,49 @@ plt.axis("on")
 ### OUTPUT :
 
 1. Original Image.
-
-
+<img width="662" height="408" alt="Screenshot 2026-07-30 141604" src="https://github.com/user-attachments/assets/ec83e49f-e0a2-4b6d-9ffd-0887c7b88779" />
 
 2. Image with Line.
-
-
+<img width="695" height="415" alt="Screenshot 2026-07-30 141612" src="https://github.com/user-attachments/assets/2da6d78e-f404-45c9-a820-8a1c28091b45" />
 
 3. Image with Circle.
-
-
+<img width="757" height="405" alt="Screenshot 2026-07-30 141619" src="https://github.com/user-attachments/assets/60efca52-037c-471f-bcf2-b4aec067695b" />
 
 4. Image with Rectangle.
-
-
+<img width="702" height="407" alt="Screenshot 2026-07-30 141632" src="https://github.com/user-attachments/assets/e2c1b13c-b5c4-450f-a148-0cf435429ddf" />
 
 5. Image with Text.
-
-
+<img width="738" height="408" alt="Screenshot 2026-07-30 141640" src="https://github.com/user-attachments/assets/657fbe26-9552-41f6-ac6c-77bbf6239479" />
 
 6. Original RBG Image.
-
-
+<img width="727" height="390" alt="Screenshot 2026-07-30 141647" src="https://github.com/user-attachments/assets/4daf3bec-6b8b-4865-886f-7a741b7072b7" />
 
 7. HSV Image .
-
-
-
+<img width="687" height="390" alt="Screenshot 2026-07-30 141700" src="https://github.com/user-attachments/assets/1e251e93-827a-447b-b19c-af8ca7ef8024" />
 
 8. GrayScale Image.
-
+<img width="653" height="402" alt="Screenshot 2026-07-30 141707" src="https://github.com/user-attachments/assets/68694383-f8ae-4d2f-b497-dd329549d766" />
 
 9. YCrCb Image.
-
+<img width="670" height="402" alt="Screenshot 2026-07-30 141714" src="https://github.com/user-attachments/assets/207a8a9b-0795-4f4c-9091-4946a8c312e4" />
 
 10. HSV to Original RGB Image.
-
+<img width="663" height="400" alt="Screenshot 2026-07-30 141721" src="https://github.com/user-attachments/assets/f47d451f-897c-421f-8067-39cfb61405c6" />
 
 11. Image with White Block
-
-
+<img width="727" height="402" alt="Screenshot 2026-07-30 141730" src="https://github.com/user-attachments/assets/9ba26be1-5125-4e68-91b9-556327b7efbd" />
 
 12. Resized Image(Half Image).
-
-
+<img width="668" height="515" alt="Screenshot 2026-07-30 141737" src="https://github.com/user-attachments/assets/b52d82b3-0697-4621-9448-9459378d6643" />
 
 13. Cropped Region Image .
-
+<img width="585" height="390" alt="Screenshot 2026-07-30 141744" src="https://github.com/user-attachments/assets/d80719c5-4d9e-4550-ad6c-91ebaf7e049e" />
 
 14. Flipped Vertical Image.
-
-
+<img width="698" height="392" alt="Screenshot 2026-07-30 141750" src="https://github.com/user-attachments/assets/278ae397-45fe-4107-b941-a6a2e3600b8b" />
 
 15. Flipped Horizontal Image.
-
-
-
+<img width="667" height="397" alt="Screenshot 2026-07-30 141757" src="https://github.com/user-attachments/assets/82e810a3-99e0-4f9c-b282-4d9c1b013abb" />
 
 ## RESULT :
 
